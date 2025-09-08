@@ -27,8 +27,7 @@ env/
 *.swp
 
 # Dataset and training outputs (regenerable)
-data/raw/
+data/
 runs/
 checkpoints/
-figures/*.png
 samples/
